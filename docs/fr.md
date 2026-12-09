@@ -98,3 +98,5 @@ L'API de Roth et la forme de ses réponses viennent de
 [pytouchlinesl](https://github.com/jnsgruk/pytouchlinesl) (jnsgruk,
 Apache-2.0), la bibliothèque de l'intégration Home Assistant. Voir
 `THIRD_PARTY_NOTICES.md`.
+
+Roth et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Roth ni approuvée par Roth.

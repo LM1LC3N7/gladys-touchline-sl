@@ -52,3 +52,5 @@ off by default, decided on a fresh read of the module, the setpoint bounded
 only when all its temperatures are within the same bounds and the module was
 read entirely; no command on a zone that cools or is switched off; HTTP 429
 and 5xx persisted in `/data` and spaced.
+
+Roth and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Roth.

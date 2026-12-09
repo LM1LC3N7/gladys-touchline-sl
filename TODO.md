@@ -90,3 +90,4 @@ container (no Docker on the development PC).
   the last program or "constant" read, the mode text says the truth. Any
   choice from the list is sent (it differs from such a mode).
 - Cooling zones: commands with their own bounds.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = https://www.roth-uk.com/fileadmin/bootstrap_package_med/Resources/img/logos/roth-werke-logo.svg (SVG of the header of roth-uk.com, unmodified). Data protection page and imprint (https://www.roth-uk.com/about-roth/about-roth-north-europe) have no rule on logos and name no trademark owner (several Roth companies), so the notice says "their respective owner".
